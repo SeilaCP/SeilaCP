@@ -19,6 +19,9 @@
   <a href="https://linkedin.com/in/seila-manh">
     <img src="https://img.shields.io/badge/LinkedIn-Seila%20Manh-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
   </a>
+  <a href="https://seilamanh.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-Seila%20Manh-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+  </a>
 </p>
 
 </div>
